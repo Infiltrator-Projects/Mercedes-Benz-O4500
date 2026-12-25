@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz O 4500](previewimage.png)
 
+## History
+
+The **O 4500** name connects two distinct periods in the history of the Gaggenau works. Wartime production began in 1943 on the L 302 chassis. With civilian transport under severe pressure and materials in short supply, the factory built a limited series of large bonneted buses before production was interrupted.
+
+In March 1948 Daimler-Benz revised the O 4500 for post-war production. The technical records identify this later chassis as the 303 series. Both versions had a gross weight of 10.5 tonnes and a six-cylinder diesel rated at 112 PS, giving the two buses very similar performance despite the change in series number.
+
+The distinction is easy to miss in a fleet list. Here the L 302 identifies the wartime vehicle and the 303 marks the return to production during reconstruction. The closely related O 5000 followed in 1949 as the works expanded its heavy passenger chassis range.
+
 ## Installation
 
 1. [Download 900004500.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-O4500/raw/refs/heads/main/production/900004500.zip).
