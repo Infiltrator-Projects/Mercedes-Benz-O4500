@@ -1,0 +1,68 @@
+{
+  "pack": "O4500",
+  "id": "900004500",
+  "repo": "Mercedes-Benz-O4500",
+  "vehicles": {
+    "l302_o4500_bus": {
+      "name": "Mercedes-Benz O 4500 (L 302) - Bus",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz O 4500 (L 302) - Bus\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 62",
+        "$MOVEMENT_POWER_KW 82",
+        "$MOVEMENT_EMPTY_WEIGHT 6.500",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 40",
+        "$AVAILABLE 1943 1944",
+        "$COUNTRY 39003"
+      ],
+      "count": 5,
+      "speed": 62.0,
+      "siren": false,
+      "paint": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    "bm303_o4500_bus": {
+      "name": "Mercedes-Benz O 4500 (303) - Bus",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 140",
+        "$NAME_STR \"Mercedes-Benz O 4500 (303) - Bus\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 62",
+        "$MOVEMENT_POWER_KW 82",
+        "$MOVEMENT_EMPTY_WEIGHT 6.500",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 40",
+        "$AVAILABLE 1948 1950",
+        "$COUNTRY 39003"
+      ],
+      "count": 5,
+      "speed": 62.0,
+      "siren": false,
+      "paint": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ]
+    }
+  },
+  "tags": [
+    "0"
+  ],
+  "title": "Mercedes-Benz O 4500",
+  "note": "Two long-bonnet bus bodies with split screens, outside headlamps, raised roof vents and individually framed window bays. The chassis lengths and window spacing differ.",
+  "gears": 5,
+  "rpm": 20
+}
