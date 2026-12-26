@@ -14,8 +14,8 @@ The distinction is easy to miss in a fleet list. Here the L 302 identifies the w
 
 ## Installation
 
-1. [Download 900004500.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-O4500/raw/refs/heads/main/production/900004500.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900004500.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-O4500/raw/refs/heads/main/production/900004500.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900004500/workshopconfig.ini`.
 
 ## Vehicles

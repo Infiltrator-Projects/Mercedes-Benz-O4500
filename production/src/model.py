@@ -339,7 +339,7 @@ def bus(tr):
             box((d*(w-.06),h-.067,a-.04),(.072,.054,.04),'red')
     wheels(ax,r,w,not van)
 
-def construct(k,v,level):
+def base_shape(k,v,level):
     global group,far,groups,tiny,key
     group='body';groups=defaultdict(list);key=k
     far=level.startswith('lod');tiny=level=='lod2'
@@ -349,3 +349,7 @@ def construct(k,v,level):
 def fittings_ini(k,v):
     a,b,ax,r,w,bn,y,h=survey(k,False)
     return [f'$LIGHT_FORWARD {d*w*.81:.4f} {r*2:.4f} {b+.079:.4f}' for d in (-1,1)]+[f'$LIGHT_BACKWARD {d*w*.81:.4f} {r*1.47:.4f} {a-.054:.4f}' for d in (-1,1)]+[f'$PARTICLE_MOVEMENT vehicle_medium 0.38 {r*.78:.4f} {a-.04:.4f}']
+
+def construct(k, v, level):
+    from refit import refit
+    return refit(k, level, base_shape(k, v, level))
